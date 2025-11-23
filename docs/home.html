@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>QR Gen - Instant, Beautiful QR Codes</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <script
+    id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { primary: "#607AFB", "background-light": "#f5f6f8", "background-dark": "#0f1323" }, fontFamily: { display: "Inter" }, borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" } } } };</script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+  </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111418] dark:text-gray-200">
+  <div class="relative flex min-h-screen w-full flex-col">
+    <header
+      class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 dark:border-gray-800 px-6 sm:px-10 lg:px-20 py-4">
+      <div class="flex items-center gap-3 text-primary">
+        <span class="material-symbols-outlined text-3xl">qr_code_2</span>
+        <h2 class="text-[#111418] dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">QR Gen</h2>
+      </div>
+    </header>
+    <main class="flex-grow">
+      <section class="py-16 sm:py-24 px-6 sm:px-10 lg:px-20">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+          <div class="flex flex-col gap-8">
+            <div class="flex flex-col gap-4 text-left">
+              <h1
+                class="text-[#111418] dark:text-white text-4xl sm:text-5xl lg:text-6xl font-black leading-tight tracking-[-0.033em]">
+                Instant, Beautiful QR Codes
+              </h1>
+              <p class="text-gray-600 dark:text-gray-400 text-base sm:text-lg font-normal leading-normal max-w-xl">
+                Create and customize high-quality QR codes for your websites, products, and campaigns in seconds.
+              </p>
+            </div>
+            <div class="flex flex-col gap-4">
+              <label class="text-sm font-medium text-gray-700 dark:text-gray-300" for="url-input">Your URL</label>
+              <div class="flex flex-col sm:flex-row items-stretch gap-3">
+                <div class="relative flex-grow">
+                  <span
+                    class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-gray-400">link</span>
+                  <input
+                    class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#111418] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-700 bg-white dark:bg-background-dark h-14 placeholder:text-gray-400 dark:placeholder:text-gray-500 pl-12 pr-4 text-base font-normal leading-normal"
+                    id="url-input" placeholder="https://example.com" value="" />
+                </div>
+                <button
+                  class="flex min-w-[84px] max-w-[480px] flex-shrink-0 cursor-pointer items-center justify-center overflow-hidden rounded-lg h-14 px-6 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+                  <span class="truncate">Generate</span>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div
+            class="flex flex-col items-center justify-center gap-6 p-6 bg-background-light dark:bg-background-dark rounded-xl border border-gray-200 dark:border-gray-800 shadow-sm">
+            <div
+              class="flex items-center justify-center w-full max-w-[300px] aspect-square bg-white dark:bg-gray-900/50 rounded-lg overflow-hidden">
+              <img class="w-full h-full object-cover" data-alt="A generated QR code for example.com"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBTx6-HcwGVbz_MWO-GmEbITHXk1xy0gTLZLhrfZl9RaoaOCZTOls3N_F23ij5pS27wvQAhmDJRrzlpWNayqANYBvloTsflY428qdJ5eNoRSN0e9uVyM5sj25iUEMQCZI74C25xfCFrlfvhgbD4gZEzwgH4u83qvZ69l_Z-MYOprYMvqRYLa1UGDwb057FXLz4wLrebFyjJc4tC8vjzOID2AeSylvNLu83UDuKLOdNFoXWXJGs0fOYX26N2_eEFMN857wSerqrVgM" />
+            </div>
+            <div class="flex w-full justify-center gap-4">
+              <button
+                class="flex flex-1 min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-lg h-12 px-5 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+                <span class="material-symbols-outlined">download</span>
+                <span class="truncate">Download</span>
+              </button>
+              <button
+                class="flex flex-1 min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-lg h-12 px-5 bg-gray-200 dark:bg-gray-700 text-[#111418] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors">
+                <span class="material-symbols-outlined">auto_fix_high</span>
+                <span class="truncate">Beautify</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="py-16 sm:py-24 px-6 sm:px-10 lg:px-20 bg-white dark:bg-gray-900/50 border-t border-gray-200 dark:border-gray-800">
+        <div class="max-w-7xl mx-auto flex flex-col items-center text-center gap-12">
+          <div class="flex flex-col gap-4 max-w-3xl">
+            <h2 class="text-[#111418] dark:text-white tracking-tight text-4xl sm:text-5xl font-black leading-tight">
+              Packed with powerful features</h2>
+            <p class="text-gray-600 dark:text-gray-400 text-lg font-normal leading-normal">Our tool is designed for
+              simplicity and power, giving you full control over your QR codes.</p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 text-left">
+            <div class="flex flex-col gap-4">
+              <span class="material-symbols-outlined text-3xl text-primary">palette</span>
+              <div class="flex flex-col gap-2">
+                <h3 class="text-xl font-bold text-[#111418] dark:text-white">Custom Styles</h3>
+                <p class="text-gray-600 dark:text-gray-400">Change colors, add your logo, and modify shapes to match
+                  your brand identity instantly.</p>
+              </div>
+            </div>
+            <div class="flex flex-col gap-4">
+              <span class="material-symbols-outlined text-3xl text-primary">ios_share</span>
+              <div class="flex flex-col gap-2">
+                <h3 class="text-xl font-bold text-[#111418] dark:text-white">High-Resolution Export</h3>
+                <p class="text-gray-600 dark:text-gray-400">Download your QR codes in high-quality PNG and SVG formats,
+                  perfect for print and digital use.</p>
+              </div>
+            </div>
+            <div class="flex flex-col gap-4">
+              <span class="material-symbols-outlined text-3xl text-primary">edit_square</span>
+              <div class="flex flex-col gap-2">
+                <h3 class="text-xl font-bold text-[#111418] dark:text-white">Dynamic Codes</h3>
+                <p class="text-gray-600 dark:text-gray-400">Update the destination URL of your QR code anytime without
+                  reprinting it.</p>
+              </div>
+            </div>
+            <div class="flex flex-col gap-4">
+              <span class="material-symbols-outlined text-3xl text-primary">monitoring</span>
+              <div class="flex flex-col gap-2">
+                <h3 class="text-xl font-bold text-[#111418] dark:text-white">Scan Analytics</h3>
+                <p class="text-gray-600 dark:text-gray-400">Track how many people are scanning your QR codes, where, and
+                  when.</p>
+              </div>
+            </div>
+            <div class="flex flex-col gap-4">
+              <span class="material-symbols-outlined text-3xl text-primary">group</span>
+              <div class="flex flex-col gap-2">
+                <h3 class="text-xl font-bold text-[#111418] dark:text-white">Bulk Creation</h3>
+                <p class="text-gray-600 dark:text-gray-400">Generate multiple QR codes at once by uploading a simple CSV
+                  file.</p>
+              </div>
+            </div>
+            <div class="flex flex-col gap-4">
+              <span class="material-symbols-outlined text-3xl text-primary">api</span>
+              <div class="flex flex-col gap-2">
+                <h3 class="text-xl font-bold text-[#111418] dark:text-white">API Access</h3>
+                <p class="text-gray-600 dark:text-gray-400">Integrate QR code generation into your own applications with
+                  our powerful API.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="py-16 sm:py-24 px-6 sm:px-10 lg:px-20">
+        <div class="max-w-7xl mx-auto flex flex-col items-center gap-12">
+          <div class="flex flex-col gap-4 text-center max-w-3xl">
+            <h2 class="text-[#111418] dark:text-white tracking-tight text-4xl sm:text-5xl font-black leading-tight">
+              Loved by creators and businesses</h2>
+            <p class="text-gray-600 dark:text-gray-400 text-lg font-normal leading-normal">Don't just take our word for
+              it. Here's what our users are saying.</p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div
+              class="flex flex-col gap-6 p-6 border border-gray-200 dark:border-gray-800 rounded-xl bg-white dark:bg-gray-900/50">
+              <p class="text-gray-700 dark:text-gray-300">"QR Gen has been a game-changer for our marketing campaigns.
+                The customization options are fantastic, and the high-resolution downloads are perfect for our print
+                materials."</p>
+              <div class="flex items-center gap-4">
+                <img alt="Avatar of Sarah L." class="w-12 h-12 rounded-full"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXeQ5g5ywunsuhHamWQ1YNmUgg6ve1ByT-eGpV0uAlYAICyz90WOBQntXTiA0Ej1MFzE1B5ck6hHOM09dNGe6oG7xczy_wF7KcNV9Y47YNqNo1x_b9D6OCywpVmY7Z8zrCXWX9hm29wfy-oa8FC_jhjCZFxxxPKrdLphAjGXKvi-zppVm_0URpNwfDgspRrEoEW2f_TLwSOZyGhqQS5Z0ODSPaIhvipBBI0VAT1COrhMaF0IqkQ55b8xiCQPcN1qaQyv7li0E3Unw" />
+                <div class="flex flex-col">
+                  <p class="font-bold text-[#111418] dark:text-white">Sarah L.</p>
+                  <p class="text-sm text-gray-500 dark:text-gray-400">Marketing Manager</p>
+                </div>
+              </div>
+            </div>
+            <div
+              class="flex flex-col gap-6 p-6 border border-gray-200 dark:border-gray-800 rounded-xl bg-white dark:bg-gray-900/50">
+              <p class="text-gray-700 dark:text-gray-300">"As a small business owner, I need tools that are fast and
+                easy to use. QR Gen is exactly that. I created QR codes for my restaurant's menus in minutes!"</p>
+              <div class="flex items-center gap-4">
+                <img alt="Avatar of Michael B." class="w-12 h-12 rounded-full"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVLb5zB1siNACHrf0wRcKDcf0ufq-eJdRQE3bH_5ZFtG73t-JuWQ5olRVhIEOIHhVSVeZUKHTGRd5c2d3biIq8q7oKbee5uWZ4B1-Rr4BBzz44taNbQOAaAvRjUTPOckLWqcZGSJNfHsU4J-xby8keIy1N42Wds-8OtVjQHEtxUOCCED9oTIt_WkpVPyQIgi5aZ8gXkyLEXOnEZXCr1nm3FcPXBwjZLw71-Xg4Kz-twkZfWPGqKR9nTCB-FHp-ZpkuThIsjWBtzh0" />
+                <div class="flex flex-col">
+                  <p class="font-bold text-[#111418] dark:text-white">Michael B.</p>
+                  <p class="text-sm text-gray-500 dark:text-gray-400">Restaurant Owner</p>
+                </div>
+              </div>
+            </div>
+            <div
+              class="flex flex-col gap-6 p-6 border border-gray-200 dark:border-gray-800 rounded-xl bg-white dark:bg-gray-900/50">
+              <p class="text-gray-700 dark:text-gray-300">"The best QR code generator out there. Simple, no sign-up
+                required, and has all the features I need. The 'Beautify' option is a really nice touch."</p>
+              <div class="flex items-center gap-4">
+                <img alt="Avatar of Emily R." class="w-12 h-12 rounded-full"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5QvzTaF9WuCx3OQ1DzjTnKHeT-xfn0pSWxkPw7RoylDx7BZlaFPtEzQMerzFPRJv4DpGC29vT0yxzuh80EzvkG1kGupriZ6sWRgxiUvU1B__Q6vdQd3W8hUN0ZExZSaYvrjgQbwcGT8t0STNVvvQ5nT7OUfyle-2Cr3kBm-emoQapY1KczIeenj2cxDjU30ph7Uz_NfNCIXxQ7Ch7b73THtjZ7hU1YYotvEeo31PaVN1ut-U7CWysJICRPuRJylavovmB55rsLSM" />
+                <div class="flex flex-col">
+                  <p class="font-bold text-[#111418] dark:text-white">Emily R.</p>
+                  <p class="text-sm text-gray-500 dark:text-gray-400">Freelance Designer</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="py-16 sm:py-24 px-6 sm:px-10 lg:px-20 bg-white dark:bg-gray-900/50 border-t border-gray-200 dark:border-gray-800">
+        <div class="max-w-3xl mx-auto flex flex-col gap-12">
+          <div class="flex flex-col gap-4 text-center">
+            <h2 class="text-[#111418] dark:text-white tracking-tight text-4xl sm:text-5xl font-black leading-tight">
+              Frequently Asked Questions</h2>
+            <p class="text-gray-600 dark:text-gray-400 text-lg font-normal leading-normal">Have questions? We have
+              answers. If you can't find what you're looking for, feel free to contact us.</p>
+          </div>
+          <div class="flex flex-col divide-y divide-gray-200 dark:divide-gray-800">
+            <div class="py-6">
+              <h3 class="font-bold text-lg text-[#111418] dark:text-white">Is QR Gen free to use?</h3>
+              <p class="text-gray-600 dark:text-gray-400 mt-2">Yes, our basic QR code generation and customization is
+                completely free and does not require an account. We offer premium features for users who need advanced
+                capabilities like analytics and dynamic codes.</p>
+            </div>
+            <div class="py-6">
+              <h3 class="font-bold text-lg text-[#111418] dark:text-white">Can I use my logo in the QR code?</h3>
+              <p class="text-gray-600 dark:text-gray-400 mt-2">Absolutely! The 'Beautify' feature allows you to upload
+                your logo, change the colors, and select different patterns to make the QR code uniquely yours.</p>
+            </div>
+            <div class="py-6">
+              <h3 class="font-bold text-lg text-[#111418] dark:text-white">Do the generated QR codes expire?</h3>
+              <p class="text-gray-600 dark:text-gray-400 mt-2">No, static QR codes generated for free will work forever
+                and will not expire. Only dynamic QR codes, which are a premium feature, are tied to an active
+                subscription.</p>
+            </div>
+            <div class="py-6">
+              <h3 class="font-bold text-lg text-[#111418] dark:text-white">What formats can I download the QR code in?
+              </h3>
+              <p class="text-gray-600 dark:text-gray-400 mt-2">You can download your QR codes in high-resolution PNG and
+                SVG formats. This ensures they look great both on screens and in print.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer
+      class="bg-white dark:bg-gray-900/50 border-t border-gray-200 dark:border-gray-800 px-6 sm:px-10 lg:px-20 py-8">
+      <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+        <p class="text-sm text-gray-500 dark:text-gray-400">© 2024 QR Gen. All rights reserved.</p>
+        <div class="flex items-center gap-6">
+          <a class="text-sm text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors"
+            href="#">Terms of Service</a>
+          <a class="text-sm text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors"
+            href="#">Privacy Policy</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+
+</html>
